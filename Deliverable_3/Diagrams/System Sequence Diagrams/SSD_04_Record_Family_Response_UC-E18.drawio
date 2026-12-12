@@ -1,0 +1,139 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="j2mYlCs4lulWVpHLeHKt">
+    <mxGraphModel dx="1322" dy="852" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="110" width="570" x="90" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="300" width="570" x="90" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="230" width="500" x="130" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Family Conact" vertex="1">
+          <mxGeometry height="60" width="30" x="160" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-6" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="680" as="sourcePoint" />
+            <mxPoint x="180.0000000000001" y="200.49999999999977" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;u&gt;:System&lt;/u&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="DqtmEhpMCvSd3jSTQwmf-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="570" y="680" as="sourcePoint" />
+            <mxPoint x="570" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-14" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;" value="Loop" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="179.45" y="310" as="sourcePoint" />
+            <mxPoint x="570.552294921875" y="310.76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="370" as="sourcePoint" />
+            <mxPoint x="571.102294921875" y="370.76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="179.45" y="450" as="sourcePoint" />
+            <mxPoint x="570.552294921875" y="450.76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-21" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="400" as="sourcePoint" />
+            <mxPoint x="570" y="399.9968964505058" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-24" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="340.0031035494942" as="sourcePoint" />
+            <mxPoint x="570" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-25" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="480.0031035494942" as="sourcePoint" />
+            <mxPoint x="570" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Alt" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#EDEDED,#FFFFFF);" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[more family contacts in priority order and time &amp;lt; 10 min]&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="300" x="180" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;answerEscalationCall(alertID, familyID)&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="345" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;memberName, alertType, alertTime, priorityOrder&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;recordFamilyResponse(alertID, familyID, confirmationNote)&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="345" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;escalation stopped, alert outcome FamilyResolved&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="345" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-32" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.998;entryY=0.637;entryDx=0;entryDy=0;entryPerimeter=0;" target="DqtmEhpMCvSd3jSTQwmf-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="130" y="420" as="sourcePoint" />
+            <mxPoint x="620" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 9px;&quot;&gt;[else]&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="165" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;recordUnansweredCall(alertID, familyID)&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="345" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;unanswered attempt logged, next contact called&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="345" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-40" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="179.45" y="600" as="sourcePoint" />
+            <mxPoint x="570.552294921875" y="600.76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-41" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="180" y="640.0031035494942" as="sourcePoint" />
+            <mxPoint x="570" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;requestEscalationStatus(alertID)&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;escalation level 2, nearest available caregiver dispatched&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="350" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;[family contacts unreachable for 10 minutes]&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="260" x="150" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="DqtmEhpMCvSd3jSTQwmf-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Opt" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="fcrzyz_bMQpyXsDebsyL-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;b style=&quot;font-size: 16px;&quot;&gt;SSD: Record Family Response (UC-E18)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="340" x="210" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="fcrzyz_bMQpyXsDebsyL-3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fontColor=light-dark(#000000,#FFFFFF);" value="&lt;span style=&quot;font-size: 10px; text-align: left;&quot;&gt;Triggered when member does not confirm safety within 5 minutes.&lt;/span&gt;&lt;br style=&quot;font-size: 10px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 10px; text-align: left;&quot;&gt;Contacts are called sequentially in priority order.&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50" width="350" x="395" y="680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
