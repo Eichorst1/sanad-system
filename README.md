@@ -19,7 +19,7 @@ Sanad is an independent living support system for elderly people living alone in
 
 ## Repository Structure
 
-- `Project Data/` — Case study inputs, stakeholder documents, and deliverable specifications.
+- `Project Data/` — Local-only case study inputs, stakeholder documents, and deliverable specifications; excluded from version control.
 - `Deliverable_1/` — System vision, stakeholder analysis, elicitation plans, and workflow activity diagrams.
 - `Deliverable_2/` — User stories, acceptance criteria, INVEST evaluation, event decomposition, and UML use case diagram.
 - `Deliverable_3/` — Domain modeling, behavioral UML diagrams, and requirements specification.
