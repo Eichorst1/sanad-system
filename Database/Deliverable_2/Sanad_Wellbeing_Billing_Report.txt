@@ -1,0 +1,23 @@
+=========================================================================================================
+Sanad Home Care Services - Operations and Wellbeing Report
+Generated On: 2026-12-18 08:45:08 (Cairo Operations)
+=========================================================================================================
+Active Monitored Members : 4
+Open / Escalated Alerts  : 2
+Completed Care Visits    : 3
+Collected Revenue (EGP)  : 7,700.00 EGP
+Unpaid / Overdue (EGP)   : 6,900.00 EGP
+---------------------------------------------------------------------------------------------------------
+ID          Member Name            District      Flag    Plan           Billing           Visits  Alerts 
+---------------------------------------------------------------------------------------------------------
+102         Mahmoud Abdel-Nasser   Heliopolis    Red     Comprehensive  P0 U0 O1          1       2      
+      Latest Wellbeing Trend: Hard fall alert escalated at 09:10; caregiver on site.
+101         Nadia El-Sayed         Maadi         Green   Comprehensive  P1 U0 O0          1       1      
+      Latest Wellbeing Trend: Stable daily movement across living room and kitchen.
+103         Samira Khedr           Zamalek       Green   Standard       P1 U0 O0          1       1      
+      Latest Wellbeing Trend: Consistent routine; pendant docked during midday nap.
+104         Kamal El-Din           New Cairo     Green   Basic          P0 U1 O0          0       0      
+      Latest Wellbeing Trend: No daily trend logged
+105         Laila Mostafa          Dokki         Green   None           N/A               0       0      
+      Latest Wellbeing Trend: No daily trend logged
+=========================================================================================================

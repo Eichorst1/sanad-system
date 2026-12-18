@@ -233,4 +233,3 @@ LEFT JOIN (
     ON m.member_id = wr.member_id
     AND wr.rn = 1
 ORDER BY days_until_expiry ASC;
-
