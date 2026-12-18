@@ -19,11 +19,11 @@ Sanad is an independent living support system for elderly people living alone in
 
 ## Repository Structure
 
-- `Deliverable_1/` — System vision, stakeholder analysis, elicitation plans, and workflow activity diagrams.
-- `Deliverable_2/` — User stories, acceptance criteria, INVEST evaluation, event decomposition, and UML use case diagram.
-- `Deliverable_3/` — Domain modeling, behavioral UML diagrams, and requirements specification.
-- `Deliverable_4/` — UI identification, menu design, storyboards, and UI screens.
-- `Database/` — Database design documents and the supplemental SQL Server database application in `Database/Deliverable_2/`.
+- `Deliverable_1/` -> System vision, stakeholder analysis, elicitation plans, and workflow activity diagrams.
+- `Deliverable_2/` -> User stories, acceptance criteria, INVEST evaluation, event decomposition, and UML use case diagram.
+- `Deliverable_3/` -> Domain modeling, behavioral UML diagrams, and requirements specification.
+- `Deliverable_4/` -> UI identification, menu design, storyboards, and UI screens.
+- `Database/` -> Database design documents and the supplemental SQL Server database application in `Database/Deliverable_2/`.
 
 ## Run the Supplemental Database GUI
 
