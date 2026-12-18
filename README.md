@@ -34,3 +34,5 @@ Sanad is an independent living support system for elderly people living alone in
 3. Configure `SANAD_DB_SERVER`, `SANAD_DB_NAME`, `SANAD_DB_USER`, and `SANAD_DB_PASSWORD` for your connection. The app defaults to `localhost` and `SanadDB`; set both login variables for SQL authentication. Keep credentials out of the repository.
 4. From the repository root, run `python Database/Deliverable_2/sanad_gui.py`.
 5. Select **4. Care & Billing Report**, click **Generate Live Report**, then use **Export Report (.txt)** to save a copy.
+
+## Here's our JIRA to track ourselves professionally of course: [https://sanad-project25.atlassian.net/jira/software/projects/KAN/list]
