@@ -1,7 +1,7 @@
 # Sanad Home Care Services (Project 25)
 
-**Course:** C-SW312 — Introduction to Software Engineering (Fall 2026)  
-**Client:** Sanad Home Care Services — Dr. Hoda Fakhry
+**Course:** C-SW312 Introduction to Software Engineering (Fall 2026)  
+**Client:** Sanad Home Care Services
 
 ## Overview
 
