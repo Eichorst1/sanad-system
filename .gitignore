@@ -1,1 +1,32 @@
 /Project Data/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local credentials and environment files
+.env
+.env.*
+*.env
+!*.env.example
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local SQL Server data and backups
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn

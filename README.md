@@ -23,4 +23,14 @@ Sanad is an independent living support system for elderly people living alone in
 - `Deliverable_2/` — User stories, acceptance criteria, INVEST evaluation, event decomposition, and UML use case diagram.
 - `Deliverable_3/` — Domain modeling, behavioral UML diagrams, and requirements specification.
 - `Deliverable_4/` — UI identification, menu design, storyboards, and UI screens.
-- `Database/` — Entity-Relationship Diagram (ERD) and database project description.
+- `Database/` — Database design documents and the supplemental SQL Server database application in `Database/Deliverable_2/`.
+
+## Run the Supplemental Database GUI
+
+1. Install Python with Tk support, Microsoft ODBC Driver 18 for SQL Server, and the Python packages:
+   `python -m pip install customtkinter pyodbc`
+   Use `py -3` on Windows or `python3` on macOS/Linux if `python` is unavailable.
+2. Execute `Database/Deliverable_2/sanad_db.sql` once on your SQL Server to create `SanadDB` and its sample data.
+3. Configure `SANAD_DB_SERVER`, `SANAD_DB_NAME`, `SANAD_DB_USER`, and `SANAD_DB_PASSWORD` for your connection. The app defaults to `localhost` and `SanadDB`; set both login variables for SQL authentication. Keep credentials out of the repository.
+4. From the repository root, run `python Database/Deliverable_2/sanad_gui.py`.
+5. Select **4. Care & Billing Report**, click **Generate Live Report**, then use **Export Report (.txt)** to save a copy.
