@@ -1,0 +1,315 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI-02: Routine Profile — Sanad</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6F8F2',
+        'on-primary-container': '#003733',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#93000B',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-container': '#C5FFC8',
+        'on-success-container': '#005320',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-lg flex items-center justify-between shrink-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-primary flex items-center justify-center text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">health_and_safety</span>
+        </div>
+        <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Sanad</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: badge-role -->
+        <span data-component-id="badge-role" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">
+          <span data-design-text-token="label-md">Care Coordinator</span>
+        </span>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface font-label text-label-md" aria-hidden="true">
+            SK
+          </div>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Salma Khaled</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- App Body: Sidebar + Main Content -->
+    <div class="flex-1 flex min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+      <!-- Left 2-Level Sidebar -->
+      <aside class="w-64 shrink-0 bg-surface border-r border-outline-variant p-gutter-md flex flex-col gap-gutter-lg min-h-[1024px]" aria-label="Primary navigation" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <nav class="flex flex-col gap-gutter-lg">
+          <!-- Category 1: Members -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="px-gutter-sm py-gutter-xs flex items-center gap-gutter-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+              <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Members</span>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs pl-gutter-sm">
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_search</span>
+                  <span data-design-text-token="label-lg">All Members</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_note</span>
+                  <span data-design-text-token="label-lg">Routine Profiles</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">clinical_notes</span>
+                  <span data-design-text-token="label-lg">Care Notes</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 2: Schedule -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="px-gutter-sm py-gutter-xs flex items-center gap-gutter-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_today</span>
+              <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Schedule</span>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs pl-gutter-sm">
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">task_alt</span>
+                  <span data-design-text-token="label-lg">Daily Check-ins</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-page-margin">
+        <div class="max-w-3xl flex flex-col gap-gutter-lg">
+
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface-variant">
+            <span>Members</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            <span>Routine Profiles</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            <span class="text-on-surface font-medium">Hajja Fatma</span>
+          </nav>
+
+          <!-- Page Header -->
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Routine Profile — Hajja Fatma</h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+              Configure daily wake-up time, meal reminders, and medication instructions for Hajja Fatma.
+            </p>
+          </div>
+
+          <!-- Routine Form -->
+          <form class="flex flex-col gap-gutter-lg" novalidate>
+
+            <!-- Section 1: Wake-up Time -->
+            <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">1. Wake-up Time</h2>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  Sets the start of her daily check-in and morning reminder window.
+                </p>
+              </header>
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-64">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Wake-up time</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">schedule</span>
+                  <input type="text" value="07:00" class="w-full rounded border border-outline-variant bg-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+                </div>
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">24-hour format (HH:MM)</span>
+              </label>
+            </section>
+
+            <!-- Section 2: Meals -->
+            <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">2. Meals</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Scheduled meal times used to anchor food-dependent medications.
+                  </p>
+                </div>
+                <!-- COMPONENT: button-with-icon -->
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-surface-container-lowest border border-outline-variant text-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-primary-container/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">Add meal</span>
+                </button>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container-low border border-outline-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">restaurant</span>
+                    <span class="font-body text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">Breakfast · 08:00</span>
+                  </div>
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Breakfast" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 3: Medications -->
+            <section class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">3. Medications</h2>
+                  <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                    Daily prescriptions with reminder times and administration notes.
+                  </p>
+                </div>
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded bg-surface-container-lowest border border-outline-variant text-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-primary-container/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">Add medicine</span>
+                </button>
+              </header>
+
+              <!-- Existing Medication Row -->
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container-low border border-outline-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-[18px] text-primary" aria-hidden="true">medication</span>
+                    <span class="font-body text-body-md text-on-surface tabular-nums" data-design-text-token="body-md">Metformin · 09:00 · Take after breakfast</span>
+                  </div>
+                  <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove Metformin" class="inline-flex items-center justify-center w-8 h-8 rounded text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Draft New Medicine Row with Inline Validation Notice -->
+              <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+                <div class="grid grid-cols-3 gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Medicine name</span>
+                    <input type="text" placeholder="e.g. Amlodipine" aria-invalid="true" class="w-full rounded border border-error bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-error focus:outline-none focus:ring-2 focus:ring-error/20">
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Reminder time</span>
+                    <input type="text" placeholder="HH:MM" aria-invalid="true" class="w-full rounded border border-error bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface tabular-nums placeholder:text-outline focus:border-error focus:outline-none focus:ring-2 focus:ring-error/20">
+                  </label>
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Instructions (optional)</span>
+                    <input type="text" placeholder="e.g. Before sleep" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+                  </label>
+                </div>
+
+                <!-- COMPONENT: alert-error -->
+                <div role="alert" data-component-id="alert-error" data-component-type="alert" data-component-variant="error" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-error-container border border-error/30 text-on-error-container">
+                  <span class="material-symbols-outlined text-[18px] text-error shrink-0" aria-hidden="true">error</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Medicine needs a name and a reminder time.</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Footer Actions -->
+            <footer class="flex items-center justify-end gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Cancel</span>
+              </button>
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Confirm Routine</span>
+              </button>
+            </footer>
+
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

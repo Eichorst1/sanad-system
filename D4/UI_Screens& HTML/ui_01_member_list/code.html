@@ -1,0 +1,300 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI-01: Member List — Sanad</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F766E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D6F8F2',
+        'on-primary-container': '#003733',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#93000B',
+        'success': '#16A34A',
+        'on-success': '#002109',
+        'success-container': '#C5FFC8',
+        'on-success-container': '#005320',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Bar -->
+    <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-lg flex items-center justify-between shrink-0 z-20">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-primary flex items-center justify-center text-on-primary" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">health_and_safety</span>
+        </div>
+        <span class="font-headline text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">Sanad</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: badge-role -->
+        <span data-component-id="badge-role" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md">
+          <span data-design-text-token="label-md">Care Coordinator</span>
+        </span>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface font-label text-label-md" aria-hidden="true">
+            SK
+          </div>
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Salma Khaled</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- App Body: Sidebar + Main Content -->
+    <div class="flex-1 flex min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+      <!-- Left 2-Level Sidebar -->
+      <aside class="w-64 shrink-0 bg-surface border-r border-outline-variant p-gutter-md flex flex-col gap-gutter-lg min-h-[1024px]" aria-label="Primary navigation" data-stitch-vh="min-h-[1024px]===min-h-screen">
+        <nav class="flex flex-col gap-gutter-lg">
+          <!-- Category 1: Members -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="px-gutter-sm py-gutter-xs flex items-center gap-gutter-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">group</span>
+              <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Members</span>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs pl-gutter-sm">
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_search</span>
+                  <span data-design-text-token="label-lg">All Members</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">event_note</span>
+                  <span data-design-text-token="label-lg">Routine Profiles</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">clinical_notes</span>
+                  <span data-design-text-token="label-lg">Care Notes</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category 2: Schedule -->
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="px-gutter-sm py-gutter-xs flex items-center gap-gutter-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_today</span>
+              <span class="font-label text-label-md uppercase tracking-wider" data-design-text-token="label-md">Schedule</span>
+            </div>
+            <ul class="flex flex-col gap-gutter-xs pl-gutter-sm">
+              <li>
+                <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded font-label text-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">task_alt</span>
+                  <span data-design-text-token="label-lg">Daily Check-ins</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </aside>
+
+      <!-- Main Content Area -->
+      <main class="flex-1 p-page-margin">
+        <div class="max-w-4xl flex flex-col gap-gutter-lg">
+
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-sm font-body text-body-sm text-on-surface-variant">
+            <span>Members</span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+            <span class="text-on-surface font-medium">Routine Profiles</span>
+          </nav>
+
+          <!-- Page Header -->
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Members You Manage</h1>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+              Review assigned elderly members and open a routine profile to manage wake-up times, meals, and daily medications.
+            </p>
+          </div>
+
+          <!-- Member List Cards -->
+          <div class="flex flex-col gap-gutter-md">
+
+            <!-- Member Row 1: Hajja Fatma -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0" aria-hidden="true">
+                  HF
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Hajja Fatma</h2>
+                    <!-- COMPONENT: badge-status-success -->
+                    <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                      <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-md">Routine: Active</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Wake-up 07:00 · 3 meals · 2 daily medications
+                  </p>
+                </div>
+              </div>
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-primary text-on-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Open Routine</span>
+              </button>
+            </article>
+
+            <!-- Member Row 2: Ustaz Mahmoud -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-surface-container text-on-surface flex items-center justify-center font-title text-title-md shrink-0" aria-hidden="true">
+                  UM
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Ustaz Mahmoud</h2>
+                    <!-- COMPONENT: badge-status-warning -->
+                    <span data-component-id="badge-status-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+                      <span class="w-2 h-2 rounded-full bg-warning" aria-hidden="true"></span>
+                      <span data-design-text-token="label-md">Routine: Needs update</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Wake-up 06:30 · Evening medication dosage pending review
+                  </p>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-primary text-on-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Open Routine</span>
+              </button>
+            </article>
+
+            <!-- Member Row 3: Sayeda Nadia -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0" aria-hidden="true">
+                  SN
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Sayeda Nadia</h2>
+                    <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                      <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-md">Routine: Active</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Wake-up 07:30 · 3 meals · 3 daily medications
+                  </p>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-primary text-on-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Open Routine</span>
+              </button>
+            </article>
+
+            <!-- Member Row 4: Hadj Ibrahim -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-md p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-title text-title-md shrink-0" aria-hidden="true">
+                  HI
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm flex-wrap">
+                    <h2 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Hadj Ibrahim</h2>
+                    <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+                      <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+                      <span data-design-text-token="label-md">Routine: Active</span>
+                    </span>
+                  </div>
+                  <p class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+                    Wake-up 06:45 · 3 meals · 1 daily medication
+                  </p>
+                </div>
+              </div>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-primary text-on-primary font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:opacity-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                <span data-design-text-token="label-lg">Open Routine</span>
+              </button>
+            </article>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>
