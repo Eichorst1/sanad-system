@@ -34,3 +34,11 @@ Desktop.ini
 # Local research notes and indexes
 /research/
 
+# Java build outputs and runtime SQLite databases
+*.class
+D5/03_Sanad_Java_App/out/
+*.db
+
+# Local submission archive
+/Deliverable 5.zip
+

@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="8JPAc7DWb5zqSfkKw7FZ">
+    <mxGraphModel dx="948" dy="1695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="8LLvS5FX4uJJmg68GILR-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Accept optional filter criteria (date range, actor, action type) from Founder &amp;amp; Director&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Request filtered audit trail from handler&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Display read-only table of matching audit records or empty-state message&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="100" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• AuditTrailHandler&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="370" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of CRC Cards" vertex="1">
+          <mxGeometry height="30" width="130" x="250" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditTrailView «view»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="100" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Receive audit trail query request and validate date range filters&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Delegate read-only retrieval of matching audit records to AuditRecord&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Return read-only list of audit records&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• AuditRecord&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="370" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditTrailHandler «controller»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="100" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Request filtered immutable audit records from AuditDA&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Provide read-only access to audit entry fields (no update or delete permitted per FR-28)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="100" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• AuditDA&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="370" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditRecord «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="100" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Execute read-only filtered queries on audit log storage by date range, actor, and action&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="100" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="370" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="100" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Back of CRC Cards" vertex="1">
+          <mxGeometry height="30" width="120" x="640" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);verticalAlign=top;align=left;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="570" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;DailyWellbeingView «view»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="570" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="110" width="250" x="570" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingSummaryController «controller»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="570" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;b style=&quot;font-size: 11px; text-align: left;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• auditID : String [Key]&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• actor : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• action : AuditAction&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• timestamp : LocalDateTime&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• details : String&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="250" x="570" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditRecord «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="570" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;b style=&quot;font-size: 11px; text-align: left;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;i style=&quot;font-size: 11px; text-align: left;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="250" x="570" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;AuditDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="570" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="8LLvS5FX4uJJmg68GILR-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;span style=&quot;font-size: 10.5pt; line-height: 115%; font-family: Calibri, sans-serif; color: rgb(34, 34, 34);&quot;&gt;CRC Cards (Front &amp;amp; Back) — UC-E53&lt;/span&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="240" x="380" y="-60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

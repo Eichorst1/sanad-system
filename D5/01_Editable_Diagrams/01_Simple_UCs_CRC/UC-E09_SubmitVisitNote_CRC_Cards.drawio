@@ -1,0 +1,244 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="e0xvV6Geyq5ODw3Z2KAz">
+    <mxGraphModel dx="758" dy="587" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="120" width="170" x="70" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-29" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="170" y="190" as="sourcePoint" />
+            <mxPoint x="170" y="90.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="155" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="60" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-40" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;Show the visit ID, date and service&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;Take the note text&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;Send the note&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 6px;&quot;&gt;Show the saved or rejected message&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="106" width="122" x="45.5" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="SubmitVisitNoteForm" vertex="1">
+          <mxGeometry height="41" width="170" x="70" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;&amp;lt;&amp;lt;view&amp;gt;&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="125" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-43" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="SubmitVisitNoteController" vertex="1">
+          <mxGeometry height="20" width="60" x="174" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-44" edge="1" parent="1" source="J9ntjXI2rw1I91MD-uoB-28" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.201;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.993;exitY=0.886;exitDx=0;exitDy=0;exitPerimeter=0;" target="J9ntjXI2rw1I91MD-uoB-40" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6566" as="geometry">
+            <mxPoint x="120" y="180" as="sourcePoint" />
+            <mxPoint x="170" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-45" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: visitID, caregiverID, noteText" vertex="1">
+          <mxGeometry height="20" width="120" x="74" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="120" width="170" x="284.5" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="384.5" y="190" as="sourcePoint" />
+            <mxPoint x="384.5" y="90.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="369.5" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="274.5" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="SubmitVisitNoteController" vertex="1">
+          <mxGeometry height="41" width="170" x="284.5" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="339.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-53" parent="1" style="text;whiteSpace=wrap;fontSize=7;" value="Visit&#xa;Caregiver&#xa;VisitDA&#xa;CaregiverDA" vertex="1">
+          <mxGeometry height="70" width="51.5" x="388.5" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-54" edge="1" parent="1" source="J9ntjXI2rw1I91MD-uoB-46" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.201;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.993;exitY=0.886;exitDx=0;exitDy=0;exitPerimeter=0;" target="J9ntjXI2rw1I91MD-uoB-50" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6566" as="geometry">
+            <mxPoint x="334.5" y="180" as="sourcePoint" />
+            <mxPoint x="384.5" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-55" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: none" vertex="1">
+          <mxGeometry height="20" width="100" x="288.5" y="188" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-56" parent="1" style="text;whiteSpace=wrap;" value="UC-E09 Submit Visit Note: CRC Cards" vertex="1">
+          <mxGeometry height="40" width="240" x="245.5" y="9" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-50" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;Load the visit&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;Load the assigned caregiver and attach it to the&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;visit&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;Ask the visit to accept the note&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;Save the visit if the note is accepted&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 4px;&quot;&gt;Return the result to the form&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="106" width="120" x="260" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="161" width="170" x="479" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-58" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="382" y="380" as="sourcePoint" />
+            <mxPoint x="381" y="270.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="581" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="469" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Visit" vertex="1">
+          <mxGeometry height="41" width="170" x="479" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;«entity, primary class»&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="89.75" x="519" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-63" parent="1" style="text;whiteSpace=wrap;fontSize=7;" value="&#xa;Caregiver&#xa;&#xa;" vertex="1">
+          <mxGeometry height="50" width="51.5" x="590" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-64" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6587" as="geometry">
+            <mxPoint x="649" y="225" as="sourcePoint" />
+            <mxPoint x="479" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-65" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: visitID, visitDate, service Type, status, visitNote,&#xa;payrollFinalized, MAX_NOTE_LENGTH" vertex="1">
+          <mxGeometry height="20" width="170" x="482.38" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-67" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Know its status, note and payroll state&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Decide whether it can receive a note: status is&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;COMPLETED and payroll is not finalized&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Check that the submitter is its assigned caregiver&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Check the note is not empty and has 500&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;characters or fewer&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Hold the accepted note&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="160" width="135" x="454.5" y="79" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="70" width="170" x="91.5" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-71" edge="1" parent="1" source="J9ntjXI2rw1I91MD-uoB-74" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="191.5" y="380" as="sourcePoint" />
+            <mxPoint x="191.5" y="280.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="176.5" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="81.5" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-74" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;font-size: 6px;&quot;&gt;Know its caregiver ID&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="106" width="122" x="70" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Caregiver" vertex="1">
+          <mxGeometry height="41" width="170" x="91.5" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;&amp;lt;&amp;lt;entity&amp;gt;&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="146.5" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-77" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="None" vertex="1">
+          <mxGeometry height="20" width="60" x="195.5" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-78" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.004;entryY=0.88;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.993;exitY=0.886;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6566" as="geometry">
+            <mxPoint x="259.63000000000005" y="320.72" as="sourcePoint" />
+            <mxPoint x="91.5" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-79" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: caregiverID" vertex="1">
+          <mxGeometry height="20" width="100" x="94.5" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="106" width="170" x="291" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-91" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="392" y="360" as="sourcePoint" />
+            <mxPoint x="391" y="280.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="376" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="281" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Visit DA" vertex="1">
+          <mxGeometry height="41" width="170" x="291" y="239" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-95" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;&amp;lt;&amp;lt;dataAccess&amp;gt;&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="89.75" x="331" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-96" parent="1" style="text;whiteSpace=wrap;fontSize=7;" value="Visit" vertex="1">
+          <mxGeometry height="70" width="51.5" x="395" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-97" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6587" as="geometry">
+            <mxPoint x="460.88" y="360" as="sourcePoint" />
+            <mxPoint x="290.88" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-98" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: connection" vertex="1">
+          <mxGeometry height="20" width="100" x="295" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-99" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Read a visit from the database and build the Visit&amp;nbsp;&lt;/font&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;object&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;Write the visit note to the database&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="106" width="120" x="265" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-100" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="576.5" y="402" as="sourcePoint" />
+            <mxPoint x="575.5" y="292.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="106" width="170" x="485.5" y="296" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-102" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="586.5" y="382" as="sourcePoint" />
+            <mxPoint x="585.5" y="302.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Collaborators&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="570.5" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 4px;&quot;&gt;Responsibilities&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="475.5" y="291" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-105" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="CaregiverDA" vertex="1">
+          <mxGeometry height="41" width="170" x="485.5" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-106" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 7px;&quot;&gt;&amp;lt;&amp;lt;dataAccess&amp;gt;&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="89.75" x="525.5" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-107" parent="1" style="text;whiteSpace=wrap;fontSize=7;" value="caregiver" vertex="1">
+          <mxGeometry height="70" width="51.5" x="589.5" y="312" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-108" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.6587" as="geometry">
+            <mxPoint x="655.38" y="382" as="sourcePoint" />
+            <mxPoint x="485.38" y="382" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-109" parent="1" style="text;whiteSpace=wrap;fontSize=5;" value="Back of card, attributes: connection" vertex="1">
+          <mxGeometry height="20" width="100" x="489.5" y="382" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-110" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;&lt;span style=&quot;font-size: 5px;&quot;&gt;Read the caregiver assigned to a visit and build&amp;nbsp;&lt;/span&gt;&lt;font style=&quot;font-size: 5px;&quot;&gt;the Caregiver object&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="106" width="120" x="461" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="J9ntjXI2rw1I91MD-uoB-111" edge="1" parent="1" source="J9ntjXI2rw1I91MD-uoB-67" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=1;exitY=0.914;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.4083" as="geometry">
+            <Array as="points">
+              <mxPoint x="590.5" y="130" />
+            </Array>
+            <mxPoint x="590" y="199" as="sourcePoint" />
+            <mxPoint x="589.5" y="90.00000000000006" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

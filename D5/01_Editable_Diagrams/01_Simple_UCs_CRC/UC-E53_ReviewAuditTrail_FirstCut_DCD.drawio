@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="iu6OybzVMo9GUW2spncw">
+    <mxGraphModel dx="639" dy="412" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="o0MdSQckziA2Gn23hFU3-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;span style=&quot;font-size: 10.5pt; line-height: 115%; font-family: Calibri, sans-serif; color: rgb(34, 34, 34);&quot;&gt;First-Cut Design Class Diagram — UC-E53&lt;/span&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="340" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-7" edge="1" parent="1" source="o0MdSQckziA2Gn23hFU3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="o0MdSQckziA2Gn23hFU3-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-2" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;div style=&quot;font-size: 11px;&quot;&gt;«Controller»&lt;/div&gt;&lt;div style=&quot;font-size: 13px; font-weight: bold;&quot;&gt;AuditTrailHandler&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="290" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-4" parent="1" style="swimlane;swimlaneCorners=1;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;div style=&quot;font-size: 11px;&quot;&gt;&lt;div&gt;«entity»&lt;/div&gt;&lt;div style=&quot;font-size: 13px; font-weight: bold;&quot;&gt;AuditRecord&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="160" x="560" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-5" parent="o0MdSQckziA2Gn23hFU3-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-size: 11px;&quot;&gt;- auditID : String [Key]&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- actor : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- action : AuditAction&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- timestamp : LocalDateTime&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;- details : String&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+          <mxGeometry height="30" width="60" x="425" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="o0MdSQckziA2Gn23hFU3-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="0...*" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="FdoiltK9CeN6ew4lMZgb" name="Page-1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="2060" pageHeight="1340" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="75VDXAElRmEYJTfu1lHO-11" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="200" width="440" x="110" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-12" parent="75VDXAElRmEYJTfu1lHO-11" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«entity, primary class»&lt;br&gt;&lt;b&gt;Member&lt;/b&gt;" vertex="1">
+          <mxGeometry height="42.10526315789473" width="439.99999999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-13" parent="75VDXAElRmEYJTfu1lHO-11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Know its monitoring status&lt;br&gt;• Decide whether Away Mode can be enabled: monitoring is ACTIVE&lt;br&gt;• Change its monitoring status to AWAY_MODE&lt;br&gt;• Create the MonitoringPause and keep it" vertex="1">
+          <mxGeometry height="127.81954887218045" width="275" y="42.10526315789473" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-14" parent="75VDXAElRmEYJTfu1lHO-11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;MonitoringPause" vertex="1">
+          <mxGeometry height="127.81954887218045" width="165" x="275" y="42.10526315789473" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-15" parent="75VDXAElRmEYJTfu1lHO-11" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: memberID, monitoringStatus" vertex="1">
+          <mxGeometry height="30.075187969924812" width="439.99999999999994" y="169.92481203007517" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-31" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="127.82" width="375" x="720" y="806.0899999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-32" parent="75VDXAElRmEYJTfu1lHO-31" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«dataAccess»&lt;br&gt;&lt;b&gt;MonitoringPauseDA&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32.536" width="375" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-33" parent="75VDXAElRmEYJTfu1lHO-31" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Insert the new pause in the database" vertex="1">
+          <mxGeometry height="72.044" width="234.375" y="32.536" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-34" parent="75VDXAElRmEYJTfu1lHO-31" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;MonitoringPause" vertex="1">
+          <mxGeometry height="72.044" width="140.625" x="234.375" y="32.536" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-35" parent="75VDXAElRmEYJTfu1lHO-31" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: connection" vertex="1">
+          <mxGeometry height="23.24" width="375" y="104.58" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-36" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="170" width="420" x="130" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-37" parent="75VDXAElRmEYJTfu1lHO-36" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«view»&lt;br&gt;&lt;b&gt;EnableAwayModeForm&lt;/b&gt;" vertex="1">
+          <mxGeometry height="35.78947368421053" width="420" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-38" parent="75VDXAElRmEYJTfu1lHO-36" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Show the current monitoring status&lt;br&gt;• Take the planned end time&lt;br&gt;• Send the Away Mode request&lt;br&gt;• Show the confirmation or the error message" vertex="1">
+          <mxGeometry height="108.64661654135338" width="262.5" y="35.78947368421053" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-39" parent="75VDXAElRmEYJTfu1lHO-36" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;EnableAwayModeController" vertex="1">
+          <mxGeometry height="108.64661654135338" width="157.5" x="262.5" y="35.78947368421053" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-40" parent="75VDXAElRmEYJTfu1lHO-36" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: memberID, plannedEndTime, statusMessage" vertex="1">
+          <mxGeometry height="25.56390977443609" width="420" y="144.4360902255639" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-41" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="190" width="600" x="720" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-42" parent="75VDXAElRmEYJTfu1lHO-41" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«controller»&lt;br&gt;&lt;b&gt;EnableAwayModeController&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="600" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-43" parent="75VDXAElRmEYJTfu1lHO-41" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Load the member&lt;br&gt;• Ask the member to enable Away Mode&lt;br&gt;• Save the new pause and the member&#39;s new status if the request is accepted&lt;br&gt;• Return the result to the form" vertex="1">
+          <mxGeometry height="121.42857142857143" width="375" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-44" parent="75VDXAElRmEYJTfu1lHO-41" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;Member&lt;br&gt;MonitoringPause&lt;br&gt;MemberDA&lt;br&gt;MonitoringPauseDA" vertex="1">
+          <mxGeometry height="121.42857142857143" width="225" x="375" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-45" parent="75VDXAElRmEYJTfu1lHO-41" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: none" vertex="1">
+          <mxGeometry height="28.571428571428573" width="600" y="161.42857142857144" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-46" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="150" width="410" x="720" y="499.92" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-47" parent="75VDXAElRmEYJTfu1lHO-46" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«entity»&lt;br&gt;&lt;b&gt;MonitoringPause&lt;/b&gt;" vertex="1">
+          <mxGeometry height="31.578947368421055" width="410" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-48" parent="75VDXAElRmEYJTfu1lHO-46" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Know its type, AWAY_MODE&lt;br&gt;• Know who started it&lt;br&gt;• Know its start time and planned end time" vertex="1">
+          <mxGeometry height="95.86466165413535" width="256.25" y="31.578947368421055" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-49" parent="75VDXAElRmEYJTfu1lHO-46" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;None" vertex="1">
+          <mxGeometry height="95.86466165413535" width="153.75" x="256.25" y="31.578947368421055" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-50" parent="75VDXAElRmEYJTfu1lHO-46" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: pauseID, pauseType, startedBy, startTime, endTime" vertex="1">
+          <mxGeometry height="22.55639097744361" width="410" y="127.4436090225564" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-51" connectable="0" parent="1" style="group;" value="" vertex="1">
+          <mxGeometry height="160" width="600" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-52" parent="75VDXAElRmEYJTfu1lHO-51" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=13;fontColor=#000000;" value="«dataAccess»&lt;br&gt;&lt;b&gt;MemberDA&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40.72727272727273" width="600" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-53" parent="75VDXAElRmEYJTfu1lHO-51" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Responsibilities&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Read a member from the database and build the Member object&lt;br&gt;• Write the new monitoring status to the database" vertex="1">
+          <mxGeometry height="90.18181818181819" width="375" y="40.72727272727273" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-54" parent="75VDXAElRmEYJTfu1lHO-51" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=8;spacingBottom=8;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Collaborators&lt;/b&gt;&lt;br&gt;&lt;br&gt;Member" vertex="1">
+          <mxGeometry height="90.18181818181819" width="225" x="375" y="40.72727272727273" as="geometry" />
+        </mxCell>
+        <mxCell id="75VDXAElRmEYJTfu1lHO-55" parent="75VDXAElRmEYJTfu1lHO-51" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontFamily=Arial;fontSize=11;fontColor=#000000;" value="Back of card, attributes: connection" vertex="1">
+          <mxGeometry height="29.090909090909093" width="600" y="130.9090909090909" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

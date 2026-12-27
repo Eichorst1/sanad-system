@@ -1,0 +1,139 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Kt6Y23snkjiFRh_iJnJ_">
+    <mxGraphModel dx="1141" dy="716" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#ACC4E6,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700; text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;CRC Cards (Front &amp;amp; Back) — UC-E12&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="235" x="315" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Accept selected elderly member from Family Contact&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Request daily wellbeing summary from handler&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Display localized daily summary (Green/Red status, sleep, meals, activity) or status/error message&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="270" x="10" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-85" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• WellbeingSummaryController&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="160" x="280" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-86" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Front of CRC Cards" vertex="1">
+          <mxGeometry height="30" width="130" x="160" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-87" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#A3BBFF,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;DailyWellbeingView «view»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-88" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Receive daily wellbeing summary request for a family contact and member&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Delegate authorization check and summary retrieval to FamilyContact&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Format report timestamps using the family contact&#39;s time zone and return summary&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="10" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-89" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• FamilyContact&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="280" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-90" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingSummaryController «controller»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-91" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Retrieve own profile and saved time zone from database&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Verify that the requested Member is linked to this family contact&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Request the latest daily wellbeing summary from the linked Member&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="10" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-92" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• FamilyContactDA&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Member&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="160" x="280" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-93" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;FamilyContact «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-94" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Verify family-member link via MemberDA&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Request the latest daily WellbeingReport for this member&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="10" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-95" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• MemberDA&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• WellbeingReport&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="280" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-96" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#A3BBFF,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;Member «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-97" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Retrieve latest daily wellbeing report record for a member from database&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Provide daily summary status and sleep, activity, and meal indicators&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="270" x="10" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-98" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• WellbeingReportDA&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="280" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-99" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#A3BBFF,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingReport «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-100" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Read FamilyContact record by familyID from database&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="10" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-101" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="280" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-102" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#A3BBFF,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;FamilyContactDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-103" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Query database for the latest daily WellbeingReport matching memberID&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="270" x="10" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-104" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="280" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-105" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingReportDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="1290" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Back of CRC Cards" vertex="1">
+          <mxGeometry height="30" width="120" x="550" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-108" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);verticalAlign=top;align=left;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="250" x="480" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-109" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;DailyWellbeingView «view»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-110" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="250" x="480" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-111" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingSummaryController «controller»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-112" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;b style=&quot;font-size: 11px; text-align: left;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• familyID : String [Key]&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• relation : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• callOrder : int&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• timeZone : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• (Inherited from Person: personID, name, phone, email)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="250" x="480" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-113" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;FamilyContact «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-114" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;b style=&quot;font-size: 11px; text-align: left;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• memberID : String [Key]&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• address : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• monitoringStatus : MonitoringStatus&lt;/span&gt;&lt;br style=&quot;font-size: 11px; text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 11px; text-align: left;&quot;&gt;• (Inherited from Person: personID, name, phone, email)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="90" width="250" x="480" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-115" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;Member «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-116" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• reportID : String [Key]&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• reportType : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• reportDate : LocalDate&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• summaryStatus : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• sleepIndicator : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• activityIndicator : String&lt;/span&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• mealIndicator : String&lt;/span&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="480" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-117" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingReport «entity»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-118" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="250" x="480" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-119" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;FamilyContactDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-121" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="250" x="480" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-122" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;MemberDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-126" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Responsibilities:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;font-size: 11px;&quot;&gt;• Verify FamilyContact–Member link and read Member record from database&lt;/span&gt;" vertex="1">
+          <mxGeometry height="70" width="270" x="10" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-127" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#A3BBFF,#FFFFFF);align=left;spacingBottom=2;labelPosition=center;verticalLabelPosition=middle;verticalAlign=top;textDirection=ltr;labelBackgroundColor=none;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Collaborators:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="280" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-128" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;MemberDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="430" x="10" y="1150" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-130" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontColor=light-dark(#D3DAEA,#FFFFFF);align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 11px;&quot;&gt;Attributes:&lt;/b&gt;&lt;br style=&quot;font-size: 11px;&quot;&gt;&lt;i style=&quot;font-size: 11px;&quot;&gt;(None — stateless)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="480" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxih_XCygt-Y_7GI26fW-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 700;&quot;&gt;WellbeingReportDA «dataAccess»&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="250" x="480" y="1290" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
