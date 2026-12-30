@@ -42,3 +42,8 @@ D5/03_Sanad_Java_App/out/
 # Local submission archive
 /Deliverable 5.zip
 
+# Local IDE and exported discussion artifacts
+.vscode/
+/SanadDB/
+/Sanad_Wellbeing_Billing_Report.txt
+
